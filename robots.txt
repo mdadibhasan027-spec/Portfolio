@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdadibhasan027-spec.github.io/Portfolio/sitemap.xml
