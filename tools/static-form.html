@@ -1,0 +1,17 @@
+<form class="form" id="form" data-mailto="{{EMAIL}}">
+  <div class="field">
+    <label for="f-name">Your name</label>
+    <input id="f-name" name="name" type="text" autocomplete="name" maxlength="150" required>
+  </div>
+  <div class="field">
+    <label for="f-company">Company (optional)</label>
+    <input id="f-company" name="company" type="text" autocomplete="organization" maxlength="150">
+  </div>
+  <div class="field">
+    <label for="f-message">What do you need?</label>
+    <textarea id="f-message" name="message" rows="5" maxlength="1500" required aria-describedby="h-message"></textarea>
+    <p class="hint" id="h-message">The data or product you have in mind, where it comes from, and any deadline.</p>
+  </div>
+  <button class="button" type="submit">Open email draft</button>
+  <p class="hint">This opens your email app with the message filled in, ready for you to send. If nothing opens, write to <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>.</p>
+</form>

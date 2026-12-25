@@ -21,7 +21,26 @@ Then open http://localhost:8000. The built-in server doesn't read `.htaccess` an
 | `includes/contact-form.php`, `steps.php` | Used on more than one page |
 | `assets/` | Styles, script, fonts and images |
 
-## Before going live
+## Two versions
+
+- **`main` branch:** the PHP site, for ordinary web hosting. This is the original. Make edits here.
+- **`gh-pages` branch:** plain HTML exported from it, for GitHub Pages. Don't edit it by hand.
+
+The HTML version can't send email itself, so its contact form opens a filled-in draft in the visitor's email app.
+
+To update GitHub Pages after changing `main`:
+
+```
+git worktree add /tmp/pages gh-pages
+cd /tmp/pages && git rm -rq . && cd -
+php tools/export-static.php /tmp/pages https://mdadibhasan027-spec.github.io/Portfolio
+cd /tmp/pages && git add -A && git commit -m "Update site" && git push && cd -
+git worktree remove /tmp/pages
+```
+
+When grozex.com points at GitHub Pages, use `https://grozex.com` as the address and keep the `CNAME` file GitHub adds.
+
+## Before putting the PHP version live
 
 1. Create the `hello@grozex.com` mailbox, or change `CONTACT_EMAIL` in `includes/config.php`. Create `website@grozex.com` too if your host only sends from real mailboxes.
 2. Back up and remove the default WordPress install on grozex.com. The site goes in the web root (`public_html`).
