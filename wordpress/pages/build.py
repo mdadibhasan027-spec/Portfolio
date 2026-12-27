@@ -8,8 +8,8 @@ ADDR='House 8, Road 1, Future Town, Mohammadpur, Dhaka'; MAIL='hello@grozex.com'
 CSS=""".site-header,.site-footer,.ast-mobile-header-wrap,#masthead,#colophon,.entry-header{display:none!important}
 html{scroll-behavior:smooth}.ast-container,.site-content .ast-container{max-width:100%!important;padding:0!important}#primary,.entry-content,.site-main>article,.ast-article-single,.ast-separate-container .ast-article-single{margin:0!important;padding:0!important}
 .gz{--ink:#0b1b3a;--mut:#55627e;--blue:#1f4fd8;--or:#ff6a2b;--tint:#f2f5fc;--line:#e2e8f5;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.65;background:#fff;overflow:hidden}
-.gz *{box-sizing:border-box}.gz a{text-decoration:none;color:inherit}.gz p{margin:0 0 16px}.gz ul{list-style:none;margin:0;padding:0}
-.gz h1,.gz h2,.gz h3,.gz h4{font-family:inherit;color:inherit;font-weight:800;line-height:1.18;margin:0 0 14px;letter-spacing:-.015em}
+.gz *{box-sizing:border-box}.gz>*{max-width:none!important;margin-left:0!important;margin-right:0!important}.entry-content .gz a,.gz a{text-decoration:none!important;color:inherit}.gz p{margin:0 0 16px}.gz ul{list-style:none;margin:0;padding:0}
+.gz h1,.gz h2,.gz h3,.gz h4{margin-top:0;font-family:inherit;color:inherit;font-weight:800;line-height:1.18;margin:0 0 14px;letter-spacing:-.015em}
 .gz h1{font-size:clamp(34px,4.6vw,58px)}.gz h2{font-size:clamp(28px,3.2vw,40px)}.gz h3{font-size:20px}.gz h4{font-size:16px}
 .gz .w{width:min(1200px,100% - 40px);margin:0 auto}.gz .sec{padding:92px 0}.gz .tint{background:var(--tint)}.gz .dark{background:var(--ink);color:#fff}
 .gz .mut,.gz .card p,.gz .head p{color:var(--mut)}.gz .dark p{color:#b9c4dd}.gz .head{max-width:680px;margin:0 auto 46px;text-align:center}
