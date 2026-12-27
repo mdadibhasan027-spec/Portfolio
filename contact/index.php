@@ -36,7 +36,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
 }
 $sent = isset($_GET['sent']) && !$old;
 $title = $sent ? 'Enquiry sent' : 'Contact';
-$description = 'Tell Grozex about the data API or SaaS product you need.';
+$description = 'Tell Grozex about the software, SaaS, API or SEO work you need.';
 $path = '/contact/';
 $noindex = $sent;
 require __DIR__ . '/../includes/header.php';
@@ -53,6 +53,7 @@ require __DIR__ . '/../includes/header.php';
     <h1>Tell us what you need</h1>
     <p>A few sentences are enough. We’ll reply by email with questions or a proposed scope.</p>
     <p>You can also write to <a href="mailto:<?= CONTACT_EMAIL ?>"><?= CONTACT_EMAIL ?></a>.</p>
+    <p><strong>Office</strong><br><?= e(ADDRESS) ?></p>
   </div>
   <div>
 <?php if ($failed): ?>

@@ -1,12 +1,12 @@
 <?php
 $title = 'About';
-$description = 'Grozex is a three-person team in Dhaka, Bangladesh, building data APIs and SaaS products.';
+$description = 'Grozex is an IT company in Mohammadpur, Dhaka, offering IT services and building its own SaaS and API products.';
 $path = '/about/';
 require __DIR__ . '/../includes/header.php';
 ?>
 <div class="wrap page-head">
   <h1>About Grozex</h1>
-  <p>A three-person team in Dhaka, Bangladesh, building data APIs and SaaS products.</p>
+  <p>An IT company in Dhaka. We serve clients and build our own SaaS and API products.</p>
 </div>
 
 <section class="wrap service">
@@ -17,13 +17,13 @@ require __DIR__ . '/../includes/header.php';
   </div>
 </section>
 
-<section class="wrap service">
-  <h2>Founder</h2>
-  <div class="prose">
-    <h3>Najmus Sakib Adib</h3>
-    <p>Tech and creative entrepreneur and business data analyst. Adib leads Grozex and its products, Transcript API and SoldComps.</p>
-    <p><a href="https://www.linkedin.com/in/najmus-sakib-adib">Adib on LinkedIn</a></p>
-  </div>
+<section class="wrap service" id="team">
+  <h2>Leadership</h2>
+  <ul class="team">
+<?php foreach (['Founder', 'Co-founder'] as $role): // Add the name and photo here later. ?>
+    <li><div class="avatar" aria-hidden="true"></div><h3><?= $role ?></h3><p class="hint">Profile coming soon</p></li>
+<?php endforeach ?>
+  </ul>
 </section>
 
 <section class="wrap service">

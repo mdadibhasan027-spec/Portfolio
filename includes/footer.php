@@ -2,10 +2,10 @@
 <footer class="site-footer">
   <div class="wrap">
     <p class="logo">Grozex</p>
-    <p>Data APIs and SaaS products, built in Dhaka, Bangladesh.<br><a href="mailto:<?= CONTACT_EMAIL ?>"><?= CONTACT_EMAIL ?></a></p>
+    <p>IT services, SaaS products and APIs from Dhaka, Bangladesh.<br><a href="mailto:<?= CONTACT_EMAIL ?>"><?= CONTACT_EMAIL ?></a><br><?= e(ADDRESS) ?></p>
     <nav aria-label="Footer">
       <a href="/services/">Services</a>
-      <a href="/work/">Work</a>
+      <a href="/work/">Products</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
       <a href="/privacy/">Privacy policy</a>

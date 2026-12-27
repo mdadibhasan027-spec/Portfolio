@@ -11,7 +11,7 @@
   <div class="field">
     <label for="f-message">What do you need?</label>
     <textarea id="f-message" name="message" rows="5" maxlength="5000" required aria-describedby="h-message<?= isset($errors['message']) ? ' e-message' : '' ?>"<?= isset($errors['message']) ? ' aria-invalid="true"' : '' ?>><?= e($old['message'] ?? '') ?></textarea>
-    <p class="hint" id="h-message">The data or product you have in mind, where it comes from, and any deadline.</p>
+    <p class="hint" id="h-message">The service or product you need, and any deadline.</p>
 <?php if (isset($errors['message'])): ?>    <p class="error" id="e-message"><?= e($errors['message']) ?></p>
 <?php endif ?>
   </div>

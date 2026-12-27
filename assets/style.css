@@ -64,6 +64,30 @@ main:has(> .contact-band:last-child) + .site-footer { margin-top: 0; border-top:
 .legal { color: var(--soft); font-size: 1rem; }
 
 /* Home: opening and example */
+.tagline { margin-top: 1rem; font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 600; }
+.hero-side .button { margin: 0 .5rem .5rem 0; }
+.button.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.button.ghost:hover { background: var(--mist); }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: clamp(2.5rem, 5vw, 4rem); background: var(--line); border: 1px solid var(--line); }
+.stats p { background: var(--paper); padding: 1.25rem; color: var(--soft); font-size: 1rem; }
+.stats strong { display: block; color: var(--ink); font-size: 2.25rem; line-height: 1.2; }
+.cards { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.cards li { padding: 1.5rem; border: 1px solid var(--line); border-radius: 8px; }
+.cards li:hover { border-color: var(--ink); }
+.cards p { margin-top: .6rem; font-size: 1rem; color: var(--soft); }
+.cards .tag { display: inline-block; margin: 0 0 .75rem; padding: .1rem .6rem; border-radius: 99px; background: var(--d); color: var(--ink); font-size: .85rem; }
+.cards .tag.soon { background: var(--a); }
+.lead { margin-top: -1rem; color: var(--soft); }
+.section > .demo { margin-top: 1.5rem; }
+.chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+.chips li { padding: .5rem 1.1rem; border: 1px solid var(--line); border-radius: 99px; background: var(--mist); }
+.faq details { border-top: 1px solid var(--line); padding-block: 1rem; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq details p { margin-top: .6rem; }
+.team { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
+.team li { width: 14rem; padding: 1.5rem; border: 1px dashed var(--line); border-radius: 8px; }
+.avatar { width: 5rem; height: 5rem; margin-bottom: 1rem; border-radius: 50%; background: var(--mist); }
+@media (min-width: 48rem) { .stats { grid-template-columns: repeat(4, 1fr); } }
 .hero { display: grid; gap: 1.75rem var(--gap); padding-top: clamp(2rem, 5vw, 4.5rem); }
 .hero-side p { max-width: 34rem; font-size: 1.25rem; margin-bottom: 1.5rem; }
 

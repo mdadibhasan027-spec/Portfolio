@@ -1,0 +1,28 @@
+<?php
+// One list drives the home page, the services page and the footer.
+return [
+  'software' => ['Custom software development',
+    'Software shaped around how your organisation works, for businesses, schools, colleges, universities and public bodies.',
+    ['Management systems for schools, offices and shops', 'Dashboards, reports and user roles', 'Changes and support after launch']],
+  'saas' => ['SaaS development',
+    'A complete online product you can sell by subscription, built around your idea or data.',
+    ['Sign-up, accounts and API keys', 'Plans, usage metering and billing', 'Customer dashboard and admin console']],
+  'data' => ['APIs and data services',
+    'We build APIs, sell our own and collect public web data in a form your software can use.',
+    ['Ready-made APIs from our own products', 'Custom APIs and scrapers for publicly available data', 'Documentation with working examples']],
+  'seo' => ['SEO services',
+    'Help for the people searching for what you sell to find your site.',
+    ['Keyword research and page planning', 'Technical SEO: speed, structure and indexing', 'Content and on-page improvements']],
+  'pm' => ['Project management tools',
+    'One place for your team to see tasks, owners, deadlines and progress.',
+    ['Setting up a tool that fits your workflow', 'Building a custom tool when ready-made ones fall short', 'Moving existing work in and showing your team how to use it']],
+  'web' => ['Website design and development',
+    'Company websites, product sites and online shops that are quick and work well on phones.',
+    ['Design and development', 'A contact or order flow that suits your business', 'Updates and maintenance']],
+  'ai' => ['AI chatbots and agents',
+    'Assistants that answer common questions and carry out routine steps.',
+    ['Chatbots for your website or pages', 'Agents for repeated office tasks', 'Connection to your own data and tools']],
+  'social' => ['Social media automation',
+    'Less manual work in planning, publishing and following up on social channels.',
+    ['Scheduled publishing', 'Reply and lead workflows', 'Simple performance reports']],
+];

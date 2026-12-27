@@ -1,11 +1,11 @@
 <?php
-$title = 'Work';
-$description = 'API products designed, built and run by Grozex: Transcript API, SoldComps and Scraveo.';
+$title = 'Products';
+$description = 'Products by Grozex: Transcript API, SoldComps, Job API and Scraveo.';
 $path = '/work/';
 require __DIR__ . '/../includes/header.php';
 ?>
 <div class="wrap page-head">
-  <h1>Work</h1>
+  <h1>Our products</h1>
   <p>These are our own products. We designed them, built them and answer the support email.</p>
 </div>
 
@@ -26,6 +26,13 @@ require __DIR__ . '/../includes/header.php';
       <p>What items actually sold for on eBay, with the price, condition and sold date on every row. It has 15 APIs, and sold searches cover the US, UK and Australian sites.</p>
       <p><a href="https://soldcomps.co/">Visit SoldComps</a></p>
       <p class="hint">SoldComps is not affiliated with eBay Inc.</p>
+    </div>
+  </article>
+
+  <article class="upcoming">
+    <h2>Job API</h2>
+    <div class="prose">
+      <p>In development. Job listings from major job platforms through one API.</p>
     </div>
   </article>
 

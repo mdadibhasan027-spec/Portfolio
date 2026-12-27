@@ -1,18 +1,52 @@
 <?php
-$title = 'Grozex: data APIs and SaaS development';
-$description = 'Grozex builds custom data APIs, scrapers and complete SaaS products, from the first endpoint to billing, dashboard and docs.';
+$title = 'Grozex: IT services, SaaS and APIs in Dhaka';
+$description = 'Grozex is a Dhaka IT company offering custom software, SaaS development, APIs, SEO, project management tools and websites.';
 $path = '/';
+$services = require __DIR__ . '/includes/services.php';
 require __DIR__ . '/includes/header.php';
 ?>
 <section class="hero wrap">
-  <h1>We build data APIs and the products around them.</h1>
+  <div>
+    <h1>We help your business grow.</h1>
+    <p class="tagline">We plan it. We build it.</p>
+  </div>
   <div class="hero-side">
-    <p>Public web pages in, clean records out. Then the accounts, billing, dashboard and docs that turn those records into something you can sell.</p>
-    <a class="button" href="#contact">Tell us what you need</a>
+    <p>Software, SaaS, APIs, SEO and project management tools from one team in Dhaka.</p>
+    <a class="button" href="#contact">Start a project</a>
+    <a class="button ghost" href="/work/">See our products</a>
   </div>
 </section>
 
-<section class="demo wrap" aria-label="Example: a web page turned into a data record">
+<section class="wrap stats" aria-label="Grozex in numbers">
+  <p><strong>8</strong> service areas</p>
+  <p><strong>20</strong> endpoints in Transcript API</p>
+  <p><strong>12</strong> platforms it covers</p>
+  <p><strong>15</strong> APIs in SoldComps</p>
+</section>
+
+<section class="wrap section">
+  <h2>What we do</h2>
+  <ul class="cards">
+<?php foreach ($services as $id => [$name, $text]): ?>
+    <li><h3><a href="/services/#<?= $id ?>"><?= e($name) ?></a></h3><p><?= e($text) ?></p></li>
+<?php endforeach ?>
+  </ul>
+</section>
+
+<section class="wrap section">
+  <h2>Our own products</h2>
+  <ul class="cards products">
+    <li><p class="tag">Live</p><h3><a href="/work/transcript-api/">Transcript API</a></h3><p>Transcripts from YouTube, TikTok, Instagram, podcasts and more through one API.</p></li>
+    <li><p class="tag">Live</p><h3><a href="https://soldcomps.co/">SoldComps</a></h3><p>What items actually sold for on eBay, as an API.</p></li>
+    <li><p class="tag soon">In development</p><h3>Job API</h3><p>Job listings from major job platforms through one API.</p></li>
+    <li><p class="tag soon">Planned for 2027</p><h3>Scraveo</h3><p>One account for hundreds of data APIs. Pay only for successful requests.</p></li>
+  </ul>
+</section>
+
+<section class="wrap section">
+  <h2>From web page to clean data</h2>
+  <p class="lead">An example of what our data APIs do.</p>
+<div class="demo" aria-label="Example: a web page turned into a data record">
   <div class="demo-tabs" role="tablist" aria-label="Example source" hidden>
     <button role="tab" id="t-video" aria-controls="p-video" aria-selected="true">Video</button>
     <button role="tab" id="t-sale" aria-controls="p-sale" aria-selected="false" tabindex="-1">Sold listing</button>
@@ -57,32 +91,15 @@ require __DIR__ . '/includes/header.php';
 }</code></pre>
   </div>
   <p class="demo-note">Invented example. Each colour marks the same field on the page and in the record.</p>
-</section>
+</div>
 
-<section class="proof wrap">
-  <p>Our own <a href="/work/transcript-api/">Transcript API</a> does this in production, with 20 endpoints across 12 platforms.</p>
 </section>
 
 <section class="wrap section">
-  <h2>What we do</h2>
-  <ul class="rows">
-    <li><h3><a href="/services/#data">Custom data APIs and scrapers</a></h3><p>Structured data from the public sources you need, delivered through an API your team can rely on.</p></li>
-    <li><h3><a href="/services/#saas">API and SaaS development</a></h3><p>Accounts, API keys, usage billing, dashboard and docs, built around your data or idea.</p></li>
-    <li><h3><a href="/services/#sites">Product websites and technical SEO</a></h3><p>The marketing site, landing pages and documentation that help buyers find and understand the product.</p></li>
+  <h2>Who we work with</h2>
+  <ul class="chips">
+    <li>Startups</li><li>Small and medium businesses</li><li>Schools and colleges</li><li>Universities</li><li>Government and public bodies</li><li>E-commerce sellers</li><li>Developers</li><li>Agencies</li>
   </ul>
-</section>
-
-<section class="wrap section">
-  <h2>Selected work</h2>
-  <article class="feature">
-    <a class="shot" href="/work/transcript-api/"><img src="/assets/img/transcript-api-home.webp" width="1374" height="860" alt="Transcript API home page with a sample request and its JSON response"></a>
-    <div>
-      <h3>Transcript API</h3>
-      <p>One API for transcripts from YouTube, TikTok, Instagram, podcasts and more. We designed, built and run the whole product.</p>
-      <p><a href="/work/transcript-api/">Read the case study</a></p>
-    </div>
-  </article>
-  <p class="more">We also built SoldComps, an API for eBay sold prices, and are now building Scraveo, one account for hundreds of data APIs. <a href="/work/">See all work</a></p>
 </section>
 
 <section class="wrap section">
@@ -91,10 +108,25 @@ require __DIR__ . '/includes/header.php';
 </section>
 
 <section class="wrap section split">
-  <h2>You deal with the people who build it</h2>
+  <h2>Why Grozex</h2>
   <div class="prose">
-    <p>Grozex is a three-person team in Dhaka, led by Najmus Sakib Adib. We run our own API products, so we have already met the problems yours will face: changing sources, metered billing, failed requests and support.</p>
+    <p>We run our own API products, so we know the problems yours will face: billing, failed requests, support and search traffic.</p>
+    <ul>
+      <li>You deal with the people who build your project.</li>
+      <li>You see real output before the full build starts.</li>
+      <li>We tell you when an idea or a data source won’t work.</li>
+    </ul>
     <p><a href="/about/">More about us</a></p>
+  </div>
+</section>
+
+<section class="wrap section split">
+  <h2>Common questions</h2>
+  <div class="faq">
+    <details><summary>Do you work with clients outside Bangladesh?</summary><p>Yes. Our own products are built for customers in many countries, and we take client work both locally and abroad.</p></details>
+    <details><summary>How much does a project cost?</summary><p>It depends on the scope. Tell us what you need and we will agree the price with you before work starts.</p></details>
+    <details><summary>How long does it take?</summary><p>That also depends on the scope. We give you a timeline together with the price.</p></details>
+    <details><summary>Do you help after launch?</summary><p>Yes. We fix problems and make improvements after your product is live.</p></details>
   </div>
 </section>
 
@@ -103,6 +135,7 @@ require __DIR__ . '/includes/header.php';
     <div>
       <h2>Tell us what you need</h2>
       <p>A few sentences are enough. We’ll reply by email with questions or a proposed scope.</p>
+      <p><strong>Office</strong><br><?= e(ADDRESS) ?></p>
     </div>
     <?php require __DIR__ . '/includes/contact-form.php' ?>
   </div>

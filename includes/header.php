@@ -1,7 +1,7 @@
 <?php
 // Each page sets $title, $description and $path before including this file.
 require_once __DIR__ . '/config.php';
-$nav = ['/services/' => 'Services', '/work/' => 'Work', '/about/' => 'About', '/contact/' => 'Contact'];
+$nav = ['/services/' => 'Services', '/work/' => 'Products', '/about/' => 'About', '/contact/' => 'Contact'];
 $full = $path === '/' ? $title : $title . ' | ' . SITE_NAME;
 ?>
 <!DOCTYPE html>
@@ -29,7 +29,7 @@ $full = $path === '/' ? $title : $title . ' | ' . SITE_NAME;
 <script type="application/ld+json"><?= json_encode([
   '@context' => 'https://schema.org', '@type' => 'Organization', 'name' => SITE_NAME, 'url' => SITE_URL . '/',
   'email' => CONTACT_EMAIL, 'description' => $description,
-  'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Dhaka', 'addressCountry' => 'BD'],
+  'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'House 8, Road 1, Future Town, Mohammadpur', 'addressLocality' => 'Dhaka', 'addressCountry' => 'BD'],
 ], JSON_UNESCAPED_SLASHES) ?></script>
 <?php endif ?>
 </head>

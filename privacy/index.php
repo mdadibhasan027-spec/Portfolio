@@ -6,7 +6,7 @@ require __DIR__ . '/../includes/header.php';
 ?>
 <div class="wrap page-head">
   <h1>Privacy policy</h1>
-  <p>Last updated 26 December 2026. This policy covers grozex.com. Our products have their own policies.</p>
+  <p>Last updated 28 December 2026. This policy covers grozex.com. Our products have their own policies.</p>
 </div>
 <div class="wrap service">
   <h2>In short</h2>
