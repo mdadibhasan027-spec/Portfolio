@@ -1,0 +1,68 @@
+/*
+Theme Name: Grozex
+Description: Grozex IT agency theme.
+Version: 1.0
+*/
+@font-face { font-family: Archivo; src: url(archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+:root { --navy:#0c1a2e; --ink:#152238; --soft:#56637a; --line:#dfe5ee; --mist:#f3f6fb; --accent:#ffc233; --blue:#1f5eff; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; color:var(--ink); background:#fff; font:400 1.0625rem/1.65 Archivo, Arial, sans-serif; }
+img { max-width:100%; height:auto; }
+h1,h2,h3 { margin:0 0 .6rem; line-height:1.18; font-stretch:110%; text-wrap:balance; }
+h1 { font-size:clamp(2.3rem,5.5vw,4rem); } h2 { font-size:clamp(1.7rem,3.2vw,2.4rem); } h3 { font-size:1.2rem; }
+p { margin:0 0 1rem; } a { color:var(--blue); }
+.gx-wrap { width:min(100% - 2.5rem, 74rem); margin-inline:auto; }
+.gx-header { position:sticky; top:0; z-index:20; background:#fff; border-bottom:1px solid var(--line); }
+.admin-bar .gx-header { top:32px; }
+.gx-header .gx-wrap { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem 1.5rem; padding-block:.9rem; }
+.gx-logo { font-size:1.6rem; font-weight:800; font-stretch:122%; color:var(--navy); text-decoration:none; background:linear-gradient(var(--accent),var(--accent)) 0 88%/100% 34% no-repeat; }
+.gx-menu { display:flex; flex-wrap:wrap; gap:1.4rem; list-style:none; margin:0; padding:0; }
+.gx-menu a { color:var(--ink); text-decoration:none; font-weight:500; }
+.gx-menu a:hover, .gx-menu .current-menu-item a { color:var(--blue); }
+.gx-section { padding-block:clamp(3.5rem,7vw,6rem); }
+.gx-section.alt { background:var(--mist); }
+.gx-section.dark { background:var(--navy); color:#fff; }
+.gx-section.dark p { color:#c9d4e6; }
+.gx-hero { padding-block:clamp(4.5rem,10vw,8rem); background:radial-gradient(60rem 30rem at 85% 0%, #1d3f7a 0%, transparent 60%), var(--navy); }
+.gx-hero h1 { max-width:18ch; }
+.gx-hero p { max-width:40rem; font-size:1.2rem; }
+.gx-eyebrow { color:var(--accent)!important; font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:.85rem!important; }
+.gx-lead { max-width:42rem; color:var(--soft); }
+.wp-block-buttons { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:1.5rem; }
+.wp-block-button__link, .gx-form button { display:inline-block; padding:.85rem 1.5rem; border:2px solid var(--accent); border-radius:6px; background:var(--accent); color:var(--navy); font:700 1rem Archivo,Arial,sans-serif; text-decoration:none; cursor:pointer; }
+.is-style-outline .wp-block-button__link { background:transparent; border-color:currentColor; color:inherit; }
+.gx-grid { display:grid; gap:1.25rem; grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr)); margin-top:2rem; }
+.gx-grid > * { margin:0; padding:1.6rem; background:#fff; color:var(--ink); border:1px solid var(--line); border-radius:12px; }
+.gx-grid > *:hover { border-color:var(--blue); box-shadow:0 12px 30px rgba(12,26,46,.08); }
+.gx-grid p { color:var(--soft)!important; margin:0; }
+.gx-grid h3::before { content:""; display:block; width:2.4rem; height:.35rem; margin-bottom:1rem; background:var(--accent); border-radius:9px; }
+.gx-grid p.gx-tag { color:var(--blue)!important; font-size:.85rem; font-weight:700; margin-bottom:.5rem; }
+.gx-steps { counter-reset:s; }
+.gx-steps > * { counter-increment:s; }
+.gx-steps h3::before { content:"0" counter(s); width:auto; height:auto; background:none; color:var(--blue); font-size:1.7rem; margin-bottom:.4rem; }
+.gx-team > * { text-align:center; border-style:dashed; }
+.gx-team h3::before { width:6rem; height:6rem; margin:0 auto 1rem; border-radius:50%; background:var(--mist); }
+.gx-split { display:grid; gap:2rem 4rem; }
+@media (min-width:52rem) { .gx-split { grid-template-columns:5fr 7fr; } }
+.wp-block-details { border-bottom:1px solid var(--line); padding:1rem 0; }
+.wp-block-details summary { font-weight:700; cursor:pointer; }
+.gx-form { display:grid; gap:1rem; }
+.gx-form label { display:block; font-weight:600; }
+.gx-form input, .gx-form textarea, .gx-form select { width:100%; padding:.75rem .9rem; border:1px solid #b9c3d3; border-radius:6px; font:inherit; background:#fff; color:var(--ink); }
+.gx-form .hp { position:absolute; left:-99rem; }
+.gx-note { padding:1rem; border-radius:6px; background:#e7f7ec; color:#14532d!important; }
+.gx-note.bad { background:#fdecec; color:#8a1c1c!important; }
+.gx-footer { background:var(--navy); color:#c9d4e6; padding-block:3.5rem 2rem; }
+.gx-footer a { color:#fff; text-decoration:none; }
+.gx-footer .cols { display:grid; gap:2rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); }
+.gx-footer .gx-logo { color:#fff; background:none; }
+.gx-footer ul { list-style:none; padding:0; margin:0; }
+.gx-footer .legal { margin-top:2.5rem; padding-top:1.5rem; border-top:1px solid #26364f; font-size:.9rem; }
+.gx-hero-grid { display:grid; gap:3rem; align-items:center; }
+.gx-panel { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:1rem; }
+.gx-section.dark p.gx-tile { margin:0; padding:1.4rem; border:1px solid #2b4470; border-radius:14px; background:rgba(255,255,255,.05); }
+.gx-tile strong { display:block; color:var(--accent); font-size:1.35rem; margin-bottom:.3rem; }
+.gx-footer a:visited { color:#fff; }
+@media (min-width:62rem) { .gx-hero-grid { grid-template-columns:7fr 5fr; } }
+.gx-tile br { display:none; }
